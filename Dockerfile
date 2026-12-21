@@ -1,6 +1,6 @@
 FROM php:8.5.12-fpm-alpine
 
-ARG WORDPRESS_VERSION=7.1
+ARG WORDPRESS_VERSION=7.2
 
 RUN apk add --no-cache \
     $PHPIZE_DEPS \
